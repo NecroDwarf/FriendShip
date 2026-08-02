@@ -1,0 +1,120 @@
+{
+  "expo": {
+    "name": "FriendShip",
+    "slug": "FriendShip",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo.png",
+    "scheme": "friendship",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.FriendShip",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Приложению нужен доступ к вашим фото для загрузки аватара и изображений событий",
+        "NSCameraUsageDescription": "Приложению нужен доступ к камере для создания фото",
+        "NSLocationWhenInUseUsageDescription": "Приложению нужен доступ к вашему местоположению для выбора адреса на карте",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "splash": {
+        "image": "./assets/images/logo.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#FFFFFF",
+        "dark": {
+          "image": "./assets/images/logo.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#1A1A1A"
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#5DADE2"
+      },
+      "googleServicesFile": "./google-services.json",
+      "userInterfaceStyle": "automatic",
+      "package": "com.anonymous.FriendShip",
+      "permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "splash": {
+        "image": "./assets/images/logo.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#FFFFFF",
+        "dark": {
+          "image": "./assets/images/logo.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#1A1A1A"
+        }
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Приложению нужен доступ к вашим фото для загрузки аватара и изображений событий",
+          "cameraPermission": "Приложению нужен доступ к камере для создания фото"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#5DADE2",
+          "sounds": []
+        }
+      ],
+      "expo-secure-store",
+      [
+        "@react-native-firebase/app",
+        {
+          "android": {
+            "googleServicesFile": "./google-services.json"
+          },
+          "ios": {
+            "googleServicesFile": "./GoogleService-Info.plist"
+          }
+        }
+      ],
+      [
+        "expo-navigation-bar",
+        {
+          "position": "sticky",
+          "visibility": "visible",
+          "behavior": "inset-swipe",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      "./app.plugin.js",
+      "expo-dev-client",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f4608b88-939e-4da5-ae0f-3247da70e15e"
+      }
+    }
+  }
+}
